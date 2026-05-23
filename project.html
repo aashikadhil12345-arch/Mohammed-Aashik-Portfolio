@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+      <video autoplay muted loop playsinline class="bg-video">
+    <source src="cyber-video.mp4" type="video/mp4">
+  </video>
+
+  <div class="overlay"></div>
+
+  <style>
+    .bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  z-index: -1;
+}
+  </style>
+     <!-- ===== NAVBAR ===== -->
+    <nav>
+        <div class="logo">
+            <span class="white">Mohammed</span>
+            <span class="green">Aashik</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" target="_blank">Home</a></li>
+            <li><a href="about.html" target="_blank">About</a></li>
+            <li><a href="skills.html" target="_blank">Skills</a></li>
+            <li><a href="project.html" target="_blank">Project</a></li>
+            <li><a href="contact.html" target="_blank">Contact</a></li>
+        </ul>
+    </nav>
+     <!-- ===== PROJECTS ===== -->
+    <section id="projects" class="section">
+        <h1 class="section-title">Projects</h1>
+        <div class="projects">
+            <div class="card">
+                <h3 style="color:aqua">Vulnerability Assessment Lab</h3>
+                <p>
+                    Conducted security testing in a controlled lab environment using Burp Suite and
+                    Metasploit
+                    to identify XSS, SQL Injection, and authentication flaws.
+                </p>
+            </div>
+            <div class="card">
+                <h3 style="color: aqua;">Network Hardening Project</h3>
+                <p>
+                    Configured firewall rules and implemented security policies to secure a simulated  enterprise network. 
+                </p>
+            </div>
+            <div class="card">
+                <h3 style="color: aqua;">Python Security Scanner</h3>
+                <p>
+                    Built a basic Python-based scanner to detect open ports and basic web vulnerabilities.
+                </p>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
